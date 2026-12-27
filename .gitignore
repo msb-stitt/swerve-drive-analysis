@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+docs/_build/
+# Fetched pictures, drawings and CAD views, and anything else downloaded: never committed.
+media/
+.ninja_log
+.ninja_deps
